@@ -1,5 +1,7 @@
 # 文档索引（`docs/`）
 
+> **Agent 入口**：先读 [`guides/AGENT_START_HERE.md`](./guides/AGENT_START_HERE.md)（一页：知识在哪、用哪个命令查、可信度如何、提交前跑什么）。
+
 本仓文档按**用途**分目录，`docs/` 顶层只留本索引：
 
 | 目录 | 放什么 |
