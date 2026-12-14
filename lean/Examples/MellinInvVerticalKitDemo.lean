@@ -4,7 +4,7 @@ import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
 /-!
 # End-to-End Demo for `MellinInvVerticalKit`
 
-Contributed by `@xiyveyveyve` under Apache-2.0.
+Contributed by `@Dr-HeartBeat` under Apache-2.0.
 
 The vertical line is the shift `re = 1` (`sigma = 1`) and the evaluation point
 is `x = 1 / 2`. The concrete kernel is the Gaussian `s |-> exp (-(Im s)^2)`,
