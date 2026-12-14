@@ -1,0 +1,26 @@
+{
+  "id": "DirichletHyperbolaKit",
+  "kind": "lean",
+  "stage": "verify",
+  "summary": "Exact Dirichlet hyperbola reordering: the sum over n <= N of the factor-pair sums equals the nested sum over a <= N and b <= N / a, for weights in any additive commutative monoid; with the lattice-point count and divisor-count corollaries.",
+  "path": "lean/GoldbachCircleToolkit/DirichletHyperbolaKit.lean",
+  "symbols": [
+    "GoldbachCircleToolkit.DirichletHyperbola.hyperbolaRegion",
+    "GoldbachCircleToolkit.DirichletHyperbola.mem_hyperbolaRegion",
+    "GoldbachCircleToolkit.DirichletHyperbola.hyperbolaRegion_zero",
+    "GoldbachCircleToolkit.DirichletHyperbola.sum_divisorsAntidiagonal_eq_sum_hyperbolaRegion",
+    "GoldbachCircleToolkit.DirichletHyperbola.sum_hyperbolaRegion_eq_sum_div",
+    "GoldbachCircleToolkit.DirichletHyperbola.sum_divisorsAntidiagonal_eq_sum_div",
+    "GoldbachCircleToolkit.DirichletHyperbola.sum_range_divisorsAntidiagonal_eq_sum_range_div",
+    "GoldbachCircleToolkit.DirichletHyperbola.card_hyperbolaRegion_eq_sum_div",
+    "GoldbachCircleToolkit.DirichletHyperbola.sum_card_divisors_eq_sum_div"
+  ],
+  "import": "GoldbachCircleToolkit.DirichletHyperbolaKit",
+  "imports": [
+    "Mathlib"
+  ],
+  "references": [
+    "lean/Examples/DirichletHyperbolaKitDemo.lean",
+    "docs/attribution.d/DirichletHyperbolaKit.md"
+  ]
+}
