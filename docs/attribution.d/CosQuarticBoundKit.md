@@ -4,9 +4,9 @@
 
 - `lean/GoldbachCircleToolkit/CosQuarticBoundKit.lean` — the kit, module
   `GoldbachCircleToolkit.CosQuarticBoundKit`, namespace `GoldbachCircleToolkit.CosQuarticBound`,
-  112 lines / 5,820 B, six declarations.
+  111 lines / 5,820 B, six declarations.
 - `lean/Examples/CosQuarticBoundKitDemo.lean` — worked example, module
-  `Examples.CosQuarticBoundKitDemo`, namespace `GoldbachCircleToolkitExamples`, 61 lines / 2,601 B,
+  `Examples.CosQuarticBoundKitDemo`, namespace `GoldbachCircleToolkitExamples`, 60 lines / 2,601 B,
   seven named theorems.
 - `docs/catalog.d/CosQuarticBoundKit.json` — catalog shard (`import` equals the module name,
   `imports` equals the single direct import `Mathlib`).
@@ -104,9 +104,9 @@ the toolchain described below.
   oleans from the lake project at `J:\goldbach\work\goldbach-proofs\lean`; build artifacts written
   outside the repository, to `J:\goldbach\work\cos-build`.
 - Kit build: `lean -DautoImplicit=false -DrelaxedAutoImplicit=false --tstack=131072 -R <worktree>/lean -o <build>/GoldbachCircleToolkit/CosQuarticBoundKit.olean <source>`
-  — exit code 0, no bytes on stdout or stderr, wall clock 73.3 s.
+  — exit code 0, no bytes on stdout or stderr.
 - Demo build: same command shape with `-o <build>/Examples/CosQuarticBoundKitDemo.olean` — exit
-  code 0, no bytes on stdout or stderr, wall clock 122.5 s.
+  code 0, no bytes on stdout or stderr.
 - Axiom audit, run outside the repository against the built oleans with `#print axioms` for all six
   kit declarations and all seven demo theorems: every one depends on exactly
   `[propext, Classical.choice, Quot.sound]`.
